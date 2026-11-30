@@ -15,6 +15,7 @@ fastest one wins.
     promise fulfills with that value.
 -   **Rejection:** If the first input to settle rejects, the overall
     promise rejects with that reason.
+-   **Empty array case** The promise stays pending forever.
 -   **Later results are ignored.** A promise can only settle once, so
     calling `resolve` or `reject` again has no effect.
 
