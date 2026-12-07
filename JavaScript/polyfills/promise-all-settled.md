@@ -17,6 +17,7 @@ order as the input**, regardless of completion order.
 -   **Rejection:** When an input promise rejects, its reason is stored
     as `{ status: "rejected", reason: ... }`. One rejected input does
     not reject the overall `Promise.allSettled()` result.
+- Empty Input: An empty input fulfills with [].
 
 ## 3. implementation
 
